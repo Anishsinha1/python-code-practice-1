@@ -1,0 +1,22 @@
+num1=20
+num2=10
+print("RESULT OF ARITHMETIC EXPRESSION:")
+print("1.Without using user input")
+print (f"Addition  of {num1} and {num2} :{num1+num2}")
+print (f"Subtraction of {num1} and {num2} :{num1-num2}")
+print (f"Multiplication of {num1} and {num2} :{num1*num2}")
+print (f"Division of {num1} and {num2} :{num1/num2}")
+print (f"Modulus of {num1} and {num2} :{num1%num2}")
+print (f"Exponent of {num2}  :{num2**2}")
+print (f"Floor of {num1} and {num2} :{num1//num2}")
+
+print("2. using user input")
+num3= int(input("enter the first number: "))
+num4= int(input("enter the second number: "))
+print (f"addition  of {num3} and {num4} :{num3+num4}")
+print (f"Subtraction of {num3} and {num4} :{num3-num4}")
+print (f"Multiplication of {num3} and {num4} :{num3*num4}")
+print (f"Division of {num3} and {num4} :{num3/num4}")
+print (f"Modulus of {num3} and {num4} :{num3%num4}")
+print (f"Exponent of {num4}  :{num4**2}")
+print (f"Floor of {num3} and {num4} :{num3//num4}")
